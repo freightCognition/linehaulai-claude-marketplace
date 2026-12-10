@@ -20,6 +20,7 @@ This repository hosts a collection of reusable Claude Code plugins designed to a
 - **layercake**: Headless visualization framework for unlimited custom visualizations (maximum flexibility).
 - **svelte5-runes**: Comprehensive guidance for Svelte 5 runes system, reactivity patterns, and Svelte 4→5 migration.
 - **cult-ui**: Catalog of all 134 Cult UI motion-rich shadcn/ui components (docs links, install names, dependencies) with `/cult-ui:find` and `/cult-ui:add` commands.
+- **hairline**: Lucas Marques' Hairline skills: `/hairline:hairline-create` draws an isometric line figure that answers the pointer from an idea, and `/hairline:hairline-adopt` rebuilds an SVG as one, each as a single self-contained HTML file.
 
 ### Integration & Logic
 

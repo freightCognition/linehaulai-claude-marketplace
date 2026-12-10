@@ -219,6 +219,19 @@
         "name": "linehaul.ai"
       },
       "keywords": ["cult-ui", "shadcn", "react", "tailwind", "motion", "components"]
+    },
+    {
+      "name": "hairline",
+      "source": "./plugins/hairline",
+      "version": "0.5.1",
+      "description": "Hairline figure skills: /hairline:hairline-create draws an isometric line figure that answers the pointer from an idea, and /hairline:hairline-adopt rebuilds an SVG as one. Each ships as a single self-contained HTML file.",
+      "author": {
+        "name": "Lucas Marques"
+      },
+      "homepage": "https://hairline.lucasmarkes.com/skills",
+      "repository": "https://github.com/lucasmarkes/hairline",
+      "license": "MIT",
+      "keywords": ["hairline", "svg", "isometric", "illustration", "interactive", "figure", "animation", "html"]
     }
   ]
 }

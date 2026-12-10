@@ -1,0 +1,12 @@
+{
+  "name": "hairline",
+  "version": "0.5.1",
+  "description": "Hairline figure skills: /hairline:hairline-create draws an isometric line figure that answers the pointer from an idea, and /hairline:hairline-adopt rebuilds an SVG (icon, logo, illustration) as one. Each figure ships as a single self-contained HTML file.",
+  "author": {
+    "name": "Lucas Marques"
+  },
+  "homepage": "https://hairline.lucasmarkes.com/skills",
+  "repository": "https://github.com/lucasmarkes/hairline",
+  "license": "MIT",
+  "keywords": ["hairline", "svg", "isometric", "illustration", "interactive", "figure", "animation", "html"]
+}
