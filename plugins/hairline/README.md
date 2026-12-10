@@ -12,7 +12,7 @@ Both skills also trigger on their own when you ask for a Hairline figure.
 ## Install
 
 ```shell
-/plugin install hairline --marketplace linehaul-ai/linehaulai-claude-marketplace
+/plugin install hairline --marketplace freightCognition/linehaulai-claude-marketplace
 ```
 
 Or, with the marketplace already added:
